@@ -1,0 +1,79 @@
+[
+  {
+    "time": "2026-05-11 22:08:05",
+    "type": "File",
+    "title": "Adel_Ezzat_cv.pdf.enc",
+    "status": "Success",
+    "details": "Input: Adel_Ezzat_cv.pdf.enc | Output: Adel_Ezzat_cv.pdf"
+  },
+  {
+    "time": "2026-05-11 22:07:43",
+    "type": "File",
+    "title": "Adel_Ezzat_cv.pdf",
+    "status": "Success",
+    "details": "Input: Adel_Ezzat_cv.pdf | Output: Adel_Ezzat_cv.pdf.enc"
+  },
+  {
+    "time": "2026-05-11 19:22:43",
+    "type": "Chat",
+    "title": "User B to User A",
+    "status": "Success",
+    "details": "Encrypted secure message"
+  },
+  {
+    "time": "2026-05-11 19:22:22",
+    "type": "Chat",
+    "title": "User A to User B",
+    "status": "Success",
+    "details": "Encrypted secure message"
+  },
+  {
+    "time": "2026-05-11 19:21:49",
+    "type": "File",
+    "title": "cryptography.docx.enc",
+    "status": "Success",
+    "details": "Input: cryptography.docx.enc | Output: cryptography.docx"
+  },
+  {
+    "time": "2026-05-11 19:21:25",
+    "type": "File",
+    "title": "cryptography.docx",
+    "status": "Success",
+    "details": "Input: cryptography.docx | Output: cryptography.docx.enc"
+  },
+  {
+    "time": "2026-05-11 18:57:49",
+    "type": "File",
+    "title": "Project_Proposal.pdf.enc",
+    "status": "Success",
+    "details": "Input: Project_Proposal.pdf.enc | Output: Project_Proposal.pdf"
+  },
+  {
+    "time": "2026-05-11 18:57:35",
+    "type": "File",
+    "title": "Project_Proposal.pdf.enc",
+    "status": "Success",
+    "details": "Input: Project_Proposal.pdf.enc | Output: Project_Proposal.pdf"
+  },
+  {
+    "time": "2026-05-11 18:56:34",
+    "type": "File",
+    "title": "Project_Proposal.pdf",
+    "status": "Success",
+    "details": "Input: Project_Proposal.pdf | Output: Project_Proposal.pdf.enc"
+  },
+  {
+    "time": "2026-05-11 18:56:08",
+    "type": "Chat",
+    "title": "User B to User A",
+    "status": "Success",
+    "details": "Encrypted secure message"
+  },
+  {
+    "time": "2026-05-11 18:55:33",
+    "type": "Chat",
+    "title": "User A to User B",
+    "status": "Success",
+    "details": "Encrypted secure message"
+  }
+]

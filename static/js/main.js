@@ -1,0 +1,1 @@
+function copyEncryptedText(){var encryptedNode=document.getElementById("encryptedText");if(!encryptedNode){alert("No encrypted text available yet.");return;}var textVal=encryptedNode.innerText;navigator.clipboard.writeText(textVal).then(function(){alert("Encrypted text copied to clipboard.");}).catch(function(){alert("Copy failed. Please copy manually.");});}
